@@ -1,0 +1,1 @@
+We do not store data from Facebook other than posted IDs.
